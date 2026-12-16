@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ai-finder"
-version = "0.5.0"
-description = "AI-Finder: supply chain security and compliance scanning for AI. Secure your AI supply chain and automate compliance scanning for models and components."
+version = "0.5.1"
+description = "Deprecated: use scanoss-cli ai-usage. AI-Finder: supply chain security and compliance scanning for AI."
 license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.10"
@@ -31,7 +31,7 @@ keywords = [
     "scanner",
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 7 - Inactive",
     "Environment :: Console",
     "Intended Audience :: Developers",
     "Intended Audience :: Information Technology",

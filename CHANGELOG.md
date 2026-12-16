@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-16
+
+### Deprecated
+- AI-Finder is deprecated in favour of `scanoss-cli ai-usage`; see MIGRATION.md.
+  Installed versions keep working, but no new detections will be added.
+
 ## [0.5.0] - 2026-10-28
 
 ### Removed
