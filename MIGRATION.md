@@ -2,7 +2,7 @@
 
 ai-finder is deprecated. Its replacement is the `ai-usage` command of
 [scanoss-cli](https://github.com/scanoss/scanoss-cli). This guide maps
-ai-finder 0.5.0 to `scanoss-cli ai-usage` (v0.29.0 or later).
+ai-finder 0.5.0 to `scanoss-cli ai-usage` (v0.32.2 or later).
 
 The main difference: ai-finder lists the AI a project *imports or declares*;
 `ai-usage` reports where the code *calls* AI, and what each call does.
@@ -43,7 +43,7 @@ by risk.
 | `tool` | `agent_tool` | Reported when an agent tool reaches a dangerous call, not for every tool definition. |
 | — | `prompt_flow` | New: LLM output that reaches a shell, `eval`/`exec` or SQL (OWASP LLM05), across files. |
 | `manifest_dep` | not reported | |
-| `mcp_client`, `mcp_server` in code | not reported | |
+| `mcp_client`, `mcp_server` in code | `mcp_server` | MCP servers the code launches (`npx`, `uvx`, `pipx`, `docker`, ...), connects to or defines with an MCP SDK or agent framework. A URL shows only its host and known path words; other segments appear as `***`. |
 | `agent`, `embedding`, `vector_store`, `prompt`, `guardrail`, `dataset`, `ai_component` | not reported as such | Their SDK calls appear as `model_usage` where a rule covers them. |
 
 ## What is new
@@ -63,9 +63,6 @@ by risk.
 - AI dependencies declared in manifests (`requirements.txt`, `package.json`,
   `pom.xml` and the rest).
 - Model file identification (`ai-finder identify`).
-- MCP servers launched from code with `npx`, `uvx`, `pipx` or `docker`, and
-  MCP SDK use in code.
-- Licence and supplier enrichment from PyPI, npm and Hugging Face.
 - SPDX output.
 
 ai-finder releases stay on PyPI, so pinned installs keep working.
