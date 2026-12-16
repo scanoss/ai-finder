@@ -1,5 +1,10 @@
 # AI-Finder: Supply Chain Security and Compliance Scanning for AI
 
+> **Deprecated.** AI-Finder is no longer maintained and will not receive new
+> detections. Use [`scanoss-cli ai-usage`](https://github.com/scanoss/scanoss-cli)
+> instead; the [migration guide](MIGRATION.md) maps each AI-Finder finding to its
+> replacement. Released versions stay installable from PyPI.
+
 [![PyPI](https://img.shields.io/pypi/v/ai-finder.svg)](https://pypi.org/project/ai-finder/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
